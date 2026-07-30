@@ -1,1 +1,1 @@
-1. Learn basic Git commands
+1. Learn basic Git commands (Feature branch update)
